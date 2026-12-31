@@ -2,11 +2,11 @@
 
 ### 👨‍💻 About Me
 
-- ⁠🎓 **B.Tech CSE (AI & ML)** **student at IILM University**
-- **🚀Passionate about** **Software Development**, **Artificial Intelligence**, and **Machine Learning**
-- **⁠🛠️ Currently learning** **C**, **C++**, **Python**, **Data Structures & Algorithms (DSA)**, and **AI/ML concepts**
-- ⁠🎯 **Goal: Building real-world impactful software applications**
--📍 **Greater Noida, Uttar Pradesh, India**
+🎓 B.Tech CSE (AI & ML) Student @ IILM University
+💻 Learning C, C++, Python & Data Structures
+🤖 Exploring Artificial Intelligence & Machine Learning
+🚀 Building projects and improving every day
+📍 Greater Noida, India
 
 ---
 
